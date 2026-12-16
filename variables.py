@@ -18,3 +18,16 @@ print(name[0:]) # will print from char start to end  "Shubham"
 # Strings are immutable 
 
 print(len(name))
+
+a = 10 
+b = a 
+
+print(id(a),id(b))   #if variable have same data will refer to same object so it have same id 
+
+k =  10 
+print(id(k))
+
+# to declare constant we can not make it constant but we can show inteenstion for that to make variable capital 
+PI = 3.14
+
+
