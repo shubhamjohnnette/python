@@ -26,5 +26,9 @@ str = "Hello "
 range(0,10)
 
 print(list(range(10)))
+# range(start , stop , step)
+
 # dict
+
+data = {1:'shubham',2:'shikha',4:'amit'}
 
